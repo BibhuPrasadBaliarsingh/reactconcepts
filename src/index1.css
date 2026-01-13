@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    height: auto;
+    width: 100%;
+    background-color: rgba(7, 22, 16, 0.767);
+    text-align: center;
+    /* display: flex; */
+}
+button{
+    padding: 10px 20px;
+    font-size: larger;
+    
+}
+.cardhome{
+    padding: 30px;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 100px;
+}
+.card{
+    height: 500px;
+    width: 400px;
+    overflow: hidden;
+    background-color: white;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+.card>.top{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    z-index: 2;
+}
+.lefttop{
+    height: 100%;
+    width: 60%;
+    /* background-color: aquamarine; */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.lefttop>p:first-child{
+    text-transform: uppercase;
+    text-align: start;
+    color: rgb(36, 36, 95);
+    font-weight: bold;
+}
+.lefttop>p:last-child{
+    text-align: start;
+    font-size: 1.1rem;
+    color: white;
+}
+.righttop{
+    height: 100%;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.righttop>span{
+    height: 100%;
+    width: 50%;
+    border-radius: 50%;
+    background-color: lightpink;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: x-large;
+}
+.mid{
+    position: relative;
+    height: 50%;
+    width: 65%;
+    border-radius: 50%;
+    background-color: lightpink;
+    margin: 40px auto;
+}
+.mid>img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    left: -15px;
+    top: 10px;
+    /* object-fit: contain; */
+    background-color:rgb(248, 222, 226);
+}
+.bottom{
+    height: 15%;
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    position: relative;
+
+}
+.bottom>.rate{
+    color: rgba(255, 182, 193, 0.336);
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: end;
+    justify-content: start;
+    font-size: xx-large;
+}
+.bottom>.button{
+    height: 100%;
+    position: absolute;
+    right: 0;
+    width: 50%;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+.button>button{
+    text-transform: uppercase;
+    font-size: 12px;
+    border-radius: 20px;
+    background-color: rgb(22, 22, 88);
+    color: white;
+    padding: 10px 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.random{
+    height: 130%;
+    width: 130%;
+    position: absolute;
+    left: -50%;
+    top: -70%;
+    z-index: -1;
+    transform: rotate(70deg);
+}
+
+
+
+
+.closebtn{
+    width: 10%;
+    display: inline-block;
+}
+.mainform{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+form{
+    height: auto;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px 2px gray;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-evenly;
+}
+input{
+    padding: 10px;
+    width: 80%;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: rgba(127, 255, 212, 0.295);
+}
+button{
+    width: 70%;
+    border-radius: 8px;
+    border: none;
+    background-color: lightblue;
+}
+button:hover{
+    transition: background-color 2s;
+    background-color: rgb(78, 165, 194);
+    color: white;
+}
